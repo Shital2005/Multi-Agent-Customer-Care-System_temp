@@ -1,4 +1,4 @@
-# Intelligent Multi-Agent Customer Support Platform
+# Intelligent Multi-Agent Customer Support System
 
 A **production-ready demonstration** of AI agents working together to deliver exceptional customer service. Multiple specialized agents coordinate seamlessly to handle orders, technical support, product inquiries, and problem resolution - showcasing the future of automated customer care.
 
